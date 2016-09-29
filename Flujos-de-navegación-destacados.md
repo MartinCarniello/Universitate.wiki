@@ -1,4 +1,4 @@
-*Registro y acceso*
+**Registro y acceso**
 Utilizamos una gema que ya es casi un standard en la comunidad de Rails que se llama Devise. La misma maneja registro de usuarios, accesos, sesiones, autenticación con protocolos como los de OAuth (que es una funcionalidad que tenemos que tener en cuenta para más adelante).
 
 * Búsqueda:
